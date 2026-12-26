@@ -1,0 +1,51 @@
+<svg viewBox="0 0 548 344" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pi Roam 的三层拆解图：浏览器、主服务、会话进程">
+<defs>
+<pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse" patternTransform="rotate(25)"><path d="M0 0v4" stroke="var(--green)" stroke-width="1.15"/></pattern>
+<pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse"><circle cx="6" cy="6" r=".82" fill="var(--dim)" opacity=".45"/></pattern>
+<g id="sheet" stroke-linejoin="round" stroke-width="1.55" stroke="var(--green)">
+<path d="M121 71 265 9 406 69 262 133Z" fill="var(--paper)"/>
+<path d="M121 71 262 133V145L121 83Z" fill="var(--mint)"/>
+<path d="M262 133 406 69V81L262 145Z" fill="var(--green)"/>
+<path d="M128 74 255 130v12L128 86Z" fill="url(#hatch)" stroke="none"/>
+<path d="M274 132 285 127M293 124l7-3m8-4 7-3" stroke="var(--paper)" stroke-width="2"/>
+</g>
+<g id="chip" stroke="var(--green)" stroke-width="1.35" stroke-linejoin="round">
+<path d="M0 0 37-16 74 0 37 16Z" fill="var(--mint)"/><path d="M0 0 37 16v17L0 17Z" fill="var(--paper)"/><path d="m37 16 37-16v17L37 33Z" fill="var(--green)"/>
+<path d="M5 8 30 19M5 12l25 11M5 16l25 11"/><path d="m42 22 13-6" stroke="var(--paper)" stroke-width="2"/>
+</g>
+</defs>
+<rect width="548" height="344" fill="url(#dots)"/>
+<g fill="none" stroke="var(--green)" stroke-width="1" opacity=".55" stroke-dasharray="3 5">
+<path d="M121 40v208M406 43v211M262 12v309M67 218l303 131M106 320l367-159M74 92 281 1M256 0l220 95"/>
+</g>
+<path d="m123 253 139 62 144-64-145-60Z" fill="url(#hatch)" opacity=".5"/>
+<use href="#sheet" y="156"/>
+<use href="#chip" x="151" y="218"/><use href="#chip" x="218" y="247"/><use href="#chip" x="282" y="218"/>
+<g fill="none" stroke="var(--orange)" stroke-width="2" stroke-dasharray="4 3"><path d="M187 217v-41m68 67v-46m65 19v-42"/></g>
+<use href="#sheet" y="81"/>
+<g transform="translate(208 141)" stroke="var(--green)" stroke-width="1.55" stroke-linejoin="round">
+<path d="M-14 0 50-27 122 4 57 33Z" fill="var(--mint)"/>
+<path d="M-14 0 57 33v18l-71-32Z" fill="var(--paper)"/>
+<path d="M57 33 122 4v19L57 51Z" fill="var(--green)"/>
+<path d="M-5 10 42 31m-47-17 47 21"/>
+<path d="m68 36 12-5m8-4 13-6" stroke="var(--paper)" stroke-width="3"/>
+</g>
+<path d="m160 155 23 10 12-5m91 42 33-15-10-5" fill="none" stroke="var(--orange)" stroke-width="2"/>
+<use href="#sheet" y="5"/>
+<g transform="translate(165 69) matrix(1 .43 -.94 .42 0 0)" stroke="var(--green)" stroke-width="2.2" fill="var(--paper)">
+<rect x="0" y="-84" width="116" height="94" rx="6"/><path d="M0-63h116M29-62V9M7-50H20M7-41H20M7-32H20" fill="none"/>
+<circle cx="9" cy="-74" r="2.8" fill="var(--orange)" stroke="none"/><circle cx="18" cy="-74" r="2"/><circle cx="27" cy="-74" r="2"/>
+<rect x="39" y="-53" width="66" height="33" rx="3" fill="var(--green)"/>
+<path d="m47-45 8 7-8 7m14 0h13" fill="none" stroke="var(--paper)" stroke-width="3.4"/>
+<path d="M39-9h54M39 0h28"/>
+</g>
+<g fill="none" stroke="var(--orange)" stroke-width="1.8" stroke-linecap="round">
+<path d="M400 73c51 8 77 22 77 44 0 31-55 65-136 91-116 37-251 44-273-3-11-23 15-51 53-72" stroke-dasharray="3 5"/>
+<path d="M433 160c-49 33-155 65-250 70-61 4-102-4-113-23"/>
+<path fill="var(--orange)" d="m419 158 23-4-14 16-2-8Z"/>
+<circle fill="var(--paper)" cx="88" cy="221" r="5"/></g>
+<g fill="none" stroke="var(--green)" stroke-width="1">
+<path d="M338 56h53l31-31h97M173 162l-37-41H19M327 239h54l33 34h107"/>
+<g fill="var(--green)"><circle cx="338" cy="56" r="3"/><circle cx="173" cy="162" r="3"/><circle cx="327" cy="239" r="3"/></g></g>
+<g font-size="11" font-family="monospace" letter-spacing="1.2" fill="var(--green)"><text x="423" y="19">01 / PAGE</text><text x="19" y="115">02 / SERVER</text><text x="415" y="290">03 / WORKER</text></g>
+</svg>

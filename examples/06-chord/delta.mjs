@@ -1,0 +1,20 @@
+import assert from 'node:assert/strict';
+import { track, applyImmutable } from '@earendil-works/chord/delta';
+
+const tracker = track({north:{mm:25},south:{mm:9},memo:'初始'});
+const before = tracker.value;
+const edit = tracker.beginChange();
+edit.state.north.mm += 10;
+edit.state.memo += '，复测';
+const patch = edit.prepare();
+assert.equal(tracker.value,before);
+const copy = applyImmutable(patch.base,patch.ops);
+tracker.adopt(patch);
+console.log('旧值',JSON.stringify(before));
+console.log('变更',JSON.stringify(patch.ops));
+console.log('复原',JSON.stringify(copy));
+console.log('南站沿用原对象',copy.south === before.south);
+assert.equal(before.north.mm,25);
+assert.equal(copy.north.mm,35);
+assert.deepEqual(copy,tracker.value);
+assert.equal(copy.south,before.south);
