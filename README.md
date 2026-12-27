@@ -1,10 +1,12 @@
 # Pi Roam 漫游指南 · 第二版 2.1 修订本
 
+**[在线阅读](https://ballball1-1.github.io/pi-roam-guide/)** · [学习地图](https://ballball1-1.github.io/pi-roam-guide/#map) · [架构实验室](https://ballball1-1.github.io/pi-roam-guide/#lab) · [2.1 修订导读](https://ballball1-1.github.io/pi-roam-guide/#resources/revision)
+
 一本独立撰写的中文交互书。讨论从手机发出的一条请求怎样抵达服务、怎样被执行、断线之后怎样查清结果。每一篇都围绕同一座雨量站，最后做出能登记观测和汇总毫米数的插件。
 
 ## 阅读
 
-直接用现代浏览器打开 [site/index.html](site/index.html)。没有服务端、账号、字体下载或前端构建依赖。只有主动打开上游链接、安装实验依赖等操作需要联网。如果附件预览限制脚本，请先保存 HTML，再用浏览器打开它。
+在线阅读请点击上方链接。离线阅读时，下载 [site/index.html](site/index.html) 后用现代浏览器打开。没有服务端、账号、字体下载或前端构建依赖。只有主动打开上游链接、安装实验依赖等操作需要联网。如果附件预览限制脚本，请先保存 HTML，再用浏览器打开它。
 
 | 想解决的问题 | 建议起点 |
 | --- | --- |
